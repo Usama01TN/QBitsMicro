@@ -139,7 +139,7 @@ python -m QBitsMicro.shredder.main   # one demo with its control panel
 | <img src="https://raw.githubusercontent.com/Usama01TN/qbitsmicro/main/QBitsMicro/papercrumple/logo.png" width="40" alt=""> | `PaperCrumpleWidget` | `QBitsMicro.papercrumple` | Hold an image to crumple it into a paper ball, drag it around, release to smooth it out.            |
 | <img src="https://raw.githubusercontent.com/Usama01TN/qbitsmicro/main/QBitsMicro/shredder/logo.png" width="40" alt=""> | `ShredderWidget`     | `QBitsMicro.shredder`     | A sortable list with a paper shredder: drag a row into the slit and it falls out as curling strips. |
 
-## Notes on the translation
+## Notes on the translation:
 
 - **PaperCrumple** (three.js in the original): the original crumple simulation runs in Python in a background thread (about 5 s at the default detail, cached per configuration; the flat picture shows meanwhile) and the mesh is drawn by a small software renderer.
 - **FolderFloat** (matter.js): a small built-in solver handles the zero-gravity pills.
