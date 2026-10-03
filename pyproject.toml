@@ -1,6 +1,8 @@
 [build-system]
-requires = ["setuptools", "wheel"]
-build-backend = "setuptools.build_meta"
+# hatchling >= 1.27 supports PEP 639 license expressions and still runs on Python 3.8
+# (setuptools needs >= 77 for them, which requires Python 3.9+).
+requires = ["hatchling"]
+build-backend = "hatchling.build"
 
 [project]
 name = "QBitsMicro"
@@ -47,15 +49,18 @@ Changelog = "https://github.com/Usama01TN/qbitsmicro/blob/main/CHANGELOG.md"
 [project.gui-scripts]
 qbitsmicro = "QBitsMicro.gallery:main"
 
-[tool.setuptools.packages.find]
-include = ["QBitsMicro", "QBitsMicro.*"]
+[tool.hatch.version]
+path = "QBitsMicro/__init__.py"
 
-[tool.setuptools.package-data]
-# The project logo and every widget's logo.png (window icons of the gallery and demos).
-QBitsMicro = ["logo.png", "*/logo.png"]
+[tool.hatch.build.targets.wheel]
+# The whole package, including the project logo and every widget's logo.png.
+packages = ["QBitsMicro"]
+# 2.4 is the metadata version that introduced License-Expression (PEP 639), widely accepted by PyPI.
+core-metadata-version = "2.4"
 
-[tool.setuptools.dynamic]
-version = { attr = "QBitsMicro.__version__" }
+[tool.hatch.build.targets.sdist]
+include = ["QBitsMicro", "tests", "docs", "README.md", "LICENSE.md", "THIRD_PARTY_NOTICES.md", "CHANGELOG.md"]
+core-metadata-version = "2.4"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
