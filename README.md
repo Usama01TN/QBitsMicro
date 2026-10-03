@@ -169,6 +169,7 @@ If QBitsMicro is useful to you, feel free to support its development:
 
 - **ba9chich:** https://ba9chich.com/fr/IninouUsama
 - **Ko-fi:** https://ko-fi.com/usamatn
+
 Thank you :)
 
 ## License:
