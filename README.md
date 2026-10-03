@@ -160,7 +160,7 @@ The tests open every demo headless, animate, resize and close it, and fail on an
 
 ## Support:
 
-If QBitsMicro is useful to you, you can support its development:
+If QBitsMicro is useful to you, feel free to support its development:
 
 <p>
   <a href="https://ba9chich.com/fr/IninouUsama"><img src="https://img.shields.io/badge/ba9chich-Support%20me-E4002B?style=for-the-badge" alt="Support me on ba9chich"></a>
@@ -169,6 +169,7 @@ If QBitsMicro is useful to you, you can support its development:
 
 - **ba9chich:** https://ba9chich.com/fr/IninouUsama
 - **Ko-fi:** https://ko-fi.com/usamatn
+  Thank you :)
 
 ## License:
 
