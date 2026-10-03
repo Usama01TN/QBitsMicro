@@ -1,0 +1,5 @@
+include README.md LICENSE.md THIRD_PARTY_NOTICES.md CHANGELOG.md pyproject.toml
+recursive-include tests *.py
+recursive-include docs *.png
+recursive-include QBitsMicro *.png
+global-exclude __pycache__ *.py[cod]
