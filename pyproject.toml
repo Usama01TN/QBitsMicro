@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=77", "wheel"]
+requires = ["setuptools", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -12,7 +12,7 @@ requires-python = ">=2.6"
 # this port is a derivative work - read LICENSE.md before redistributing.
 license = "LicenseRef-MIT-Commons-Clause"
 license-files = ["LICENSE.md", "THIRD_PARTY_NOTICES.md"]
-authors = [{ name = "YOUR NAME", email = "you@example.com" }]
+authors = [{ name = "Usama01TN", email = "ininou.oussematn@gmail.com" }]
 keywords = ["pyside6", "pyqt6", "manyqt", "pyqt5", "qt", "widgets", "animation", "ui", "components", "micro-bits", "micro-interactions"]
 classifiers = [
     "Development Status :: 4 - Beta",
@@ -35,7 +35,7 @@ classifiers = [
 dependencies = ["ManyQt", "PyQt5"]
 
 [project.optional-dependencies]
-test = ["pytest>=7"]
+test = ["pytest"]
 
 [project.urls]
 Homepage = "https://github.com/Usama01TN/qbitsmicro"
