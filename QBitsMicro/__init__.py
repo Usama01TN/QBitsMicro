@@ -11,6 +11,23 @@ if dirname(__file__) not in path:
 __version__ = '0.1.0'  # type: str
 
 try:
+    from .activityribbon import ActivityRibbonWidget
+    from .ghostcomplete import GhostCompleteWidget
+    from .contextmeter import ContextMeterWidget
+    from .flyingbutton import FlyingButtonWidget
+    from .chapterrail import ChapterRailWidget
+    from .mentiondeck import MentionDeckWidget
+    from .rewritediff import RewriteDiffWidget
+    from .sourcestack import SourceStackWidget
+    from .agentrelay import AgentRelayWidget
+    from .pincluster import PinClusterWidget
+    from .agentgate import AgentGateWidget
+    from .focuslens import FocusLensWidget
+    from .keyreveal import KeyRevealWidget
+    from .signalorb import SignalOrbWidget
+    from .timewheel import TimeWheelWidget
+    from .trimrange import TrimRangeWidget
+    from .foldsend import FoldSendWidget
     from .warmtooltip import WarmTooltipWidget, warmTooltip
     from .latticeloader import LatticeLoaderWidget
     from .rubbersegment import RubberSegmentWidget
@@ -46,6 +63,23 @@ try:
     from .shredder import ShredderWidget
     from .swiperow import SwipeRowWidget
 except:
+    from activityribbon import ActivityRibbonWidget
+    from ghostcomplete import GhostCompleteWidget
+    from contextmeter import ContextMeterWidget
+    from flyingbutton import FlyingButtonWidget
+    from chapterrail import ChapterRailWidget
+    from mentiondeck import MentionDeckWidget
+    from rewritediff import RewriteDiffWidget
+    from sourcestack import SourceStackWidget
+    from agentrelay import AgentRelayWidget
+    from pincluster import PinClusterWidget
+    from agentgate import AgentGateWidget
+    from focuslens import FocusLensWidget
+    from keyreveal import KeyRevealWidget
+    from signalorb import SignalOrbWidget
+    from timewheel import TimeWheelWidget
+    from trimrange import TrimRangeWidget
+    from foldsend import FoldSendWidget
     from warmtooltip import WarmTooltipWidget, warmTooltip
     from latticeloader import LatticeLoaderWidget
     from rubbersegment import RubberSegmentWidget
@@ -82,30 +116,45 @@ except:
     from swiperow import SwipeRowWidget
 
 __all__ = [
+    'ActivityRibbonWidget',
+    'AgentGateWidget',
+    'AgentRelayWidget',
     'BellToggleWidget',
     'BranchedMenuWidget',
     'CallChipWidget',
+    'ChapterRailWidget',
     'CodeSlotsWidget',
     'CometDialWidget',
+    'ContextMeterWidget',
     'DodgeFieldWidget',
     'FlipCardWidget',
+    'FlyingButtonWidget',
+    'FocusLensWidget',
+    'FoldSendWidget',
     'FolderFloatWidget',
     'FuseButtonWidget',
+    'GhostCompleteWidget',
     'GlideSelectWidget',
     'HoldButtonWidget',
     'JellyRadioWidget',
+    'KeyRevealWidget',
     'LatticeLoaderWidget',
+    'MentionDeckWidget',
     'PaperCrumpleWidget',
     'PeekRatingWidget',
+    'PinClusterWidget',
     'PromptBarWidget',
     'PulseHeartWidget',
     'RefineFrameWidget',
+    'RewriteDiffWidget',
     'RubberSegmentWidget',
     'ScrubFieldWidget',
     'ShredderWidget',
+    'SignalOrbWidget',
     'SlideCommitWidget',
     'SlingButtonWidget',
     'SloshGaugeWidget',
+    'SourceStackWidget',
     'SpringCheckWidget',
     'SquishSwitchWidget',
     'StatusMarkWidget',
@@ -113,6 +162,8 @@ __all__ = [
     'SwipeToastWidget',
     'TearTicketWidget',
     'ThoughtLineWidget',
+    'TimeWheelWidget',
+    'TrimRangeWidget',
     'VoicePillWidget',
     'WakeSliderWidget',
     'WarmTooltipWidget',
