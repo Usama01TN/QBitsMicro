@@ -7,7 +7,7 @@ build-backend = "hatchling.build"
 [project]
 name = "QBitsMicro"
 dynamic = ["version"]
-description = "ManyQt ports of the 34 React Bits \"Micro\" components: animated, custom-painted Qt widgets."
+description = "ManyQt ports of the 51 React Bits \"Micro\" components: animated, custom-painted Qt widgets."
 readme = "README.md"
 requires-python = ">=2.6"
 # The original components are licensed under "MIT + Commons Clause License Condition v1.0" (React Bits);

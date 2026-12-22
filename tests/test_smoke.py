@@ -64,7 +64,12 @@ def test_exports():
     :return:
     """
     assert QBitsMicro.__version__
-    assert len(COMPONENTS) == 34
+    assert len(COMPONENTS) == 51
+    assert len(set(pkg for pkg, name, category, summary in COMPONENTS)) == len(COMPONENTS)
+    for pkg, name, category, summary in COMPONENTS:
+        widget = name + 'Widget'
+        assert widget in QBitsMicro.__all__
+        assert getattr(QBitsMicro, widget) is getattr(import_module('QBitsMicro.' + pkg), widget)
     for name in QBitsMicro.__all__:
         assert hasattr(QBitsMicro, name), name
 
